@@ -13,7 +13,7 @@ composer validate --strict
 composer normalize --dry-run
 ```
 
-Those are the only checks that apply. CI (`.github/workflows/ci.yml`) runs both on pushes to `1.x`; the second needs `ergebnis/composer-normalize`, which CI installs through `setup-php` and this package does not require. Dependabot checks the Composer requirements weekly. `mise.toml` pins PHP 8.2 like the other repos; run `mise trust` once.
+Those are the only checks that apply. CI (`.github/workflows/ci.yml`) runs both on pushes to `1.x`, followed by a `Required` job that fails unless they passed and is the status check branch protection requires; the second needs `ergebnis/composer-normalize`, which CI installs through `setup-php` and this package does not require. Dependabot checks the Composer requirements weekly. `mise.toml` pins PHP 8.2 like the other repos; run `mise trust` once.
 
 ## What changes here, and when
 
