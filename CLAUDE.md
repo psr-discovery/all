@@ -24,5 +24,5 @@ Those are the only checks that apply. CI (`.github/workflows/ci.yml`) runs both 
 
 ## Things to know
 
-- This repo does not take contributions. `.github/workflows/rep_readonly.yml` runs `dessant/repo-lockdown` on every new issue and pull request, with a comment pointing people to the individual library repos. Do not open pull requests here; changes are pushed to `1.x` by a maintainer.
+- This repo does not take contributions. `.github/workflows/rep_readonly.yml` runs `dessant/repo-lockdown` on every new pull request, with a comment pointing people to the individual library repos. Issues are disabled on the repo, so the workflow's `issues` trigger never fires. Do not open pull requests here; changes are pushed to `1.x` by a maintainer.
 - `autoload` and `autoload-dev` point at `src` and `tests`, which do not exist, and `extra.merge-plugin` configures a plugin this package does not require. Both are leftovers from the library template and have no effect.

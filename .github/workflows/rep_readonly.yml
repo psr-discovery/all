@@ -17,4 +17,4 @@ jobs:
       - uses: dessant/repo-lockdown@v5
         with:
           pr-comment: >
-            Thanks for your contribution! This repository is a metapackage, and therefor does not accept pull requests. Please see [the README](https://github.com/psr-discovery/all#usage) for details on making contributions to this project!
+            Thanks for your contribution! This repository is a metapackage, and therefore does not accept pull requests. Please see [the README](https://github.com/psr-discovery/all#contributing) for details on making contributions to this project!
