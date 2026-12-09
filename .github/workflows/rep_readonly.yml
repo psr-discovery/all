@@ -14,7 +14,7 @@ jobs:
   action:
     runs-on: ubuntu-latest
     steps:
-      - uses: dessant/repo-lockdown@v3
+      - uses: dessant/repo-lockdown@v5
         with:
           pr-comment: >
             Thanks for your contribution! This repository is a metapackage, and therefor does not accept pull requests. Please see [the README](https://github.com/psr-discovery/all#usage) for details on making contributions to this project!
