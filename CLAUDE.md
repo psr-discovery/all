@@ -9,10 +9,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Commands
 
 ```bash
-composer validate
+composer validate --strict
+composer normalize --dry-run
 ```
 
-That is the only check that applies. There is no CI here beyond weekly Dependabot.
+Those are the only checks that apply. CI (`.github/workflows/ci.yml`) runs both on pushes to `1.x`; the second needs `ergebnis/composer-normalize`, which CI installs through `setup-php` and this package does not require. Dependabot checks the Composer requirements weekly. `mise.toml` pins PHP 8.2 like the other repos; run `mise trust` once.
 
 ## What changes here, and when
 
