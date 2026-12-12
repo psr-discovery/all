@@ -31,6 +31,13 @@ jobs:
 
       - run: composer-normalize --dry-run
 
+  integration:
+    name: "Integration"
+    uses: psr-discovery/integration-tests/.github/workflows/integration.yml@main
+    with:
+      repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+      ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
   required:
     name: "Required"
     if: always()
