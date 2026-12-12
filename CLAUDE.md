@@ -13,7 +13,7 @@ composer validate --strict
 composer-normalize --dry-run
 ```
 
-Those are the only checks that apply. CI (`.github/workflows/ci.yml`) runs both on pull requests and pushes to `1.x`, followed by a `Required` job that fails unless they passed and is the status check branch protection requires; the second is the standalone `ergebnis/composer-normalize` tool, which CI installs through `setup-php` and this package does not require, so install it yourself to run it locally. Dependabot checks the Composer requirements weekly. `mise.toml` pins PHP 8.2 like the other repos; run `mise trust` once.
+Those are the only checks that apply. CI (`.github/workflows/ci.yml`) runs both on pull requests and pushes to `1.x`, followed by a `Required` job that fails unless they passed and is the status check branch protection requires; the second is the standalone `ergebnis/composer-normalize` tool, which CI installs through `setup-php` and this package does not require, so install it yourself to run it locally. One more job, `Integration`, calls the workflow of `psr-discovery/integration-tests` with the commit under test: it installs this metapackage from that commit into applications built on Laravel, Symfony, the Auth0 SDK and others, on PHP 8.2 to 8.6, and checks what is discovered there. Unlike in the other repos it also runs on pushes to `1.x`, because this repo takes no pull requests, and `Required` does not wait for it. Dependabot checks the Composer requirements weekly. `mise.toml` pins PHP 8.2 like the other repos; run `mise trust` once.
 
 ## What changes here, and when
 
