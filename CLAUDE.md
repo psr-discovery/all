@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-`psr-discovery/all` is a Composer metapackage: installing it pulls in the seven `psr-discovery/*-implementations` packages of the [PSR Discovery](https://github.com/psr-discovery) suite, each of which pulls in `psr-discovery/discovery`. The repo is `composer.json` and `README.md`; there is no `src/`, no tests, and no Composer scripts.
+`psr-discovery/all` is a Composer metapackage: installing it pulls in the eight `psr-discovery/*-implementations` packages of the [PSR Discovery](https://github.com/psr-discovery) suite, each of which pulls in `psr-discovery/discovery`. The repo is `composer.json` and `README.md`; there is no `src/`, no tests, and no Composer scripts.
 
 ## Commands
 
@@ -17,7 +17,7 @@ Those are the only checks that apply. CI (`.github/workflows/ci.yml`) runs both 
 
 ## What changes here, and when
 
-- The seven requirements are pinned at `^1`, so releases of the registry packages within 1.x need no change in this repo.
+- The eight requirements are pinned at `^1`, so releases of the registry packages within 1.x need no change in this repo.
 - When a new registry package joins the suite, add it to `require` and to both lists in `README.md`.
 - A bump of the minimum PHP version is made in every repo of the suite together, this one included.
 - Tags are unprefixed (`1.2.0`) on `1.x`.
