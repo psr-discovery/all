@@ -10,6 +10,7 @@
         "psr-6",
         "psr-11",
         "psr-14",
+        "psr-16",
         "psr-17",
         "psr-18"
     ],
@@ -28,7 +29,8 @@
         "psr-discovery/event-dispatcher-implementations": "^1",
         "psr-discovery/http-client-implementations": "^1",
         "psr-discovery/http-factory-implementations": "^1",
-        "psr-discovery/log-implementations": "^1"
+        "psr-discovery/log-implementations": "^1",
+        "psr-discovery/simple-cache-implementations": "^1"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
