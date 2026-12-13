@@ -12,7 +12,8 @@
         "psr-14",
         "psr-16",
         "psr-17",
-        "psr-18"
+        "psr-18",
+        "psr-20"
     ],
     "authors": [
         {
@@ -25,6 +26,7 @@
     "require": {
         "php": "^8.2",
         "psr-discovery/cache-implementations": "^1",
+        "psr-discovery/clock-implementations": "^1",
         "psr-discovery/container-implementations": "^1",
         "psr-discovery/event-dispatcher-implementations": "^1",
         "psr-discovery/http-client-implementations": "^1",
